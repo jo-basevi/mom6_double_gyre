@@ -1,0 +1,21 @@
+experiment_uuid: 3c9dc820-9102-40b0-8a7b-87057998a310
+created: '2026-06-10'
+name: mom6_test_sign_commits-test-sign-commits-3c9dc820
+model: MOM6
+url: https://github.com/jo-basevi/mom6_double_gyre.git
+contact: Jo Basevi
+email: johanna.basevi@anu.edu.au
+schema_version: 1-0-3
+description: __REPLACE_ME__  # Short description of the experiment (string, < 150 char)
+long_description: __REPLACE_ME__ # Long description of the experiment (string)
+# realm: The realm(s) included in the experiment (array of strings)
+# frequency: The frequency(/ies) included in the experiment (array of strings)
+# variable: The variable(s) included in the experiment (array of strings)
+# nominal_resolution: The nominal resolution(s) of model(s) used in the experiment (string or array of strings), e.g. 10km
+# version: The version of the experiment (number, string)
+# reference: Citation or reference information (string)
+# license: License of the experiment (string, SPDX preferred)
+# parent_experiment: experiment_uuid for parent experiment if appropriate (string)
+# related_experiments: experiment_uuids for any related experiment(s) (array of strings)
+# notes: Additional notes (string)
+# keywords: Keyword(s) associated with experiment (array of strings)
