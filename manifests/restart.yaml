@@ -2,17 +2,17 @@ format: yamanifest
 version: 1.0
 ---
 work/INPUT/MOM.res.nc:
-  fullpath: /scratch/tm70/jb4202/mom6/archive/mom6_test_sign_commits-test-sign-commits-3c9dc820/restart000/MOM.res.nc
+  fullpath: /scratch/tm70/jb4202/mom6/archive/mom6_test_sign_commits-test-sign-commits-3c9dc820/restart001/MOM.res.nc
   hashes:
-    binhash: 16fdb5aef169d9edd507a6bb1b68d205
-    sha256: dd7005575b2d09d4c5bcc8c35713d75fa98986069ce636997d69c5876115353a
-work/INPUT/MOM.res_Y0001_D051_S00000.nc:
-  fullpath: /scratch/tm70/jb4202/mom6/archive/mom6_test_sign_commits-test-sign-commits-3c9dc820/restart000/MOM.res_Y0001_D051_S00000.nc
+    binhash: 0f9ace429c1a7cb293fbea2edda2ff6a
+    sha256: 0adff08d52d38c3208e5be378200663104c7e09f12a1b8ee599c2d12be9c7895
+work/INPUT/MOM.res_Y0001_D061_S00000.nc:
+  fullpath: /scratch/tm70/jb4202/mom6/archive/mom6_test_sign_commits-test-sign-commits-3c9dc820/restart001/MOM.res_Y0001_D061_S00000.nc
   hashes:
-    binhash: b220ba9533180a593a940d9dd49f5ea0
-    sha256: 4fb8eaeeaa3f9e406a78edbfb8f54d090c1b40849c4ed02f91952e20dcea4b82
+    binhash: cbf8a71ca33acf45c735ffb7b8da9a8e
+    sha256: 8fce06407c89c6c3c83fc917e3108fdc6a01cd7719eb06cc1624a6f346ebc300
 work/INPUT/ocean_solo.res:
-  fullpath: /scratch/tm70/jb4202/mom6/archive/mom6_test_sign_commits-test-sign-commits-3c9dc820/restart000/ocean_solo.res
+  fullpath: /scratch/tm70/jb4202/mom6/archive/mom6_test_sign_commits-test-sign-commits-3c9dc820/restart001/ocean_solo.res
   hashes:
-    binhash: db08a8a3bd1f48bb0ded08a032decc87
-    sha256: 23370194c000af587f011a285005f0a4e523b42012e59bd253d0bbdd3feeab24
+    binhash: 57d59dbaaa156d9dcb0dc9e296c88d07
+    sha256: 50d091e6666876c6fc077cede2df529a823e35469f8275b469f40cc23d001755
