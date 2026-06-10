@@ -1,18 +1,3 @@
 format: yamanifest
 version: 1.0
----
-work/INPUT/MOM.res.nc:
-  fullpath: /scratch/tm70/aph502/mom6/archive/double_gyre/restart002/MOM.res.nc
-  hashes:
-    binhash: 774e38017086b3d11e165adecf12f787
-    sha256: cda1149a14e41f3c29827a3d933e7fc7ad6e6bba655a2c2856dc856c2dc85545
-work/INPUT/MOM.res_Y0001_D071_S00000.nc:
-  fullpath: /scratch/tm70/aph502/mom6/archive/double_gyre/restart002/MOM.res_Y0001_D071_S00000.nc
-  hashes:
-    binhash: 0ac468c0aeeb354a1519bd70040100b4
-    sha256: 53e04a3207fe8b022748b56cf478961d0f32b4b624a2a5eb9bc3d9dbf659fcf8
-work/INPUT/ocean_solo.res:
-  fullpath: /scratch/tm70/aph502/mom6/archive/double_gyre/restart002/ocean_solo.res
-  hashes:
-    binhash: f5b75d0a7d274e1250d59a657e914a85
-    sha256: 9265e37d8164c1388e68b2ffb83edf48072f9edc972ae1ee0e1056505d4dfa98
+--- {}

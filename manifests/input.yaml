@@ -1,3 +1,13 @@
 format: yamanifest
 version: 1.0
---- {}
+---
+work/INPUT/MOM.res.nc:
+  fullpath: /g/data/tm70/payu/mom6/double_gyre_orig/input/MOM.res.nc
+  hashes:
+    binhash: a71275905e4487d36e6a2294e290f6c4
+    sha256: 2c3aa217805246a06f74393143618ce173ced44a33971d45223e7e94d0426a45
+work/INPUT/ocean_solo.res:
+  fullpath: /g/data/tm70/payu/mom6/double_gyre_orig/input/ocean_solo.res
+  hashes:
+    binhash: c452874693c7d81d7385e7143f4b0610
+    sha256: 7061f6c4a48f31b5dc4814dd52a3a5c62fb3146b59502793c87308af8ff744c5
